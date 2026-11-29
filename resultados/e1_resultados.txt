@@ -1,0 +1,3675 @@
+### cond lectores 1 1 20 500 500 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 34.965 ms
+   CPU del proceso .............. 3.352 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        7.926       129.652
+   Escritoras ..............      864.529     17264.858
+
+ Verificacion
+politica_ok=SI
+evidencia=19  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 1 1 20 500 500 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 44.543 ms
+   CPU del proceso .............. 5.280 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        9.412       136.054
+   Escritoras ..............     1088.913     21733.925
+
+ Verificacion
+politica_ok=SI
+evidencia=19  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 1 1 20 500 500 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 42.912 ms
+   CPU del proceso .............. 4.017 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        9.110       137.808
+   Escritoras ..............     1165.187     23282.058
+
+ Verificacion
+politica_ok=SI
+evidencia=19  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 1 1 20 500 500 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 31.554 ms
+   CPU del proceso .............. 2.341 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        2.677        37.931
+   Escritoras ..............      619.360     12373.100
+
+ Verificacion
+politica_ok=SI
+evidencia=19  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 1 1 20 500 500 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 26.140 ms
+   CPU del proceso .............. 2.136 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        2.909        39.433
+   Escritoras ..............      646.723     12918.590
+
+ Verificacion
+politica_ok=SI
+evidencia=19  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 6 2 100 200 500 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 164.427 ms
+   CPU del proceso .............. 21.245 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.715       113.603
+   Escritoras ..............      622.957     94326.617
+
+ Verificacion
+politica_ok=SI
+evidencia=590  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 6 2 100 200 500 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 224.771 ms
+   CPU del proceso .............. 27.027 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        2.816       542.824
+   Escritoras ..............      784.667    126055.072
+
+ Verificacion
+politica_ok=SI
+evidencia=595  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 6 2 100 200 500 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 193.133 ms
+   CPU del proceso .............. 22.676 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        5.053       867.129
+   Escritoras ..............      636.042     96530.613
+
+ Verificacion
+politica_ok=SI
+evidencia=592  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 6 2 100 200 500 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 193.341 ms
+   CPU del proceso .............. 23.506 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        1.367       185.126
+   Escritoras ..............      727.011    115665.548
+
+ Verificacion
+politica_ok=SI
+evidencia=593  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 6 2 100 200 500 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 192.232 ms
+   CPU del proceso .............. 24.719 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        1.012       197.569
+   Escritoras ..............      629.379     94081.421
+
+ Verificacion
+politica_ok=SI
+evidencia=592  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 2 6 100 500 200 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 264.052 ms
+   CPU del proceso .............. 36.288 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................       24.386       634.034
+   Escritoras ..............     1545.063    233705.995
+
+ Verificacion
+politica_ok=SI
+evidencia=198  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 2 6 100 500 200 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 256.574 ms
+   CPU del proceso .............. 36.391 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................       16.129       557.851
+   Escritoras ..............     1631.856    189566.154
+
+ Verificacion
+politica_ok=SI
+evidencia=198  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 2 6 100 500 200 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 260.719 ms
+   CPU del proceso .............. 37.040 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................       10.171       641.097
+   Escritoras ..............     1486.765    229222.417
+
+ Verificacion
+politica_ok=SI
+evidencia=199  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 2 6 100 500 200 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 249.653 ms
+   CPU del proceso .............. 33.735 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        6.885       494.112
+   Escritoras ..............     1409.837    219704.702
+
+ Verificacion
+politica_ok=SI
+evidencia=198  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 2 6 100 500 200 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 266.791 ms
+   CPU del proceso .............. 37.499 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................       30.573       537.535
+   Escritoras ..............     1573.986    206277.915
+
+ Verificacion
+politica_ok=SI
+evidencia=198  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 8 8 100 0 0 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 2.802 ms
+   CPU del proceso .............. 3.380 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.299        40.536
+   Escritoras ..............        0.442       153.096
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 8 8 100 0 0 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 41.589 ms
+   CPU del proceso .............. 69.111 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................       17.533      1076.210
+   Escritoras ..............      357.000      3311.968
+
+ Verificacion
+politica_ok=SI
+evidencia=356  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 8 8 100 0 0 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 2.028 ms
+   CPU del proceso .............. 2.600 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.282        64.130
+   Escritoras ..............        0.631       164.918
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 8 8 100 0 0 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 17.017 ms
+   CPU del proceso .............. 28.131 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        7.553       882.106
+   Escritoras ..............      115.044      2639.660
+
+ Verificacion
+politica_ok=SI
+evidencia=49  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 8 8 100 0 0 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 1.994 ms
+   CPU del proceso .............. 2.334 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.217        33.713
+   Escritoras ..............        0.838       205.414
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 8 1 200 1000 100 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 262.814 ms
+   CPU del proceso .............. 31.167 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.664       124.964
+   Escritoras ..............     1111.362    222216.425
+
+ Verificacion
+politica_ok=SI
+evidencia=1592  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 8 1 200 1000 100 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 260.207 ms
+   CPU del proceso .............. 29.022 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.532       110.927
+   Escritoras ..............     1100.360    220006.579
+
+ Verificacion
+politica_ok=SI
+evidencia=1592  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 8 1 200 1000 100 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 259.930 ms
+   CPU del proceso .............. 29.941 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.568       157.995
+   Escritoras ..............     1103.005    220544.112
+
+ Verificacion
+politica_ok=SI
+evidencia=1592  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 8 1 200 1000 100 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 264.593 ms
+   CPU del proceso .............. 34.366 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.592       114.314
+   Escritoras ..............     1122.414    224426.584
+
+ Verificacion
+politica_ok=SI
+evidencia=1592  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond lectores 8 1 200 1000 100 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... lectores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 264.939 ms
+   CPU del proceso .............. 35.881 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        1.227       278.431
+   Escritoras ..............     1124.254    224794.391
+
+ Verificacion
+politica_ok=SI
+evidencia=1592  (lectoras_entraron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 1 1 20 500 500 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 27.540 ms
+   CPU del proceso .............. 2.363 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      709.600     13997.293
+   Escritoras ..............       47.070       927.130
+
+ Verificacion
+politica_ok=SI
+evidencia=1  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 1 1 20 500 500 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 26.071 ms
+   CPU del proceso .............. 2.104 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      648.354     12929.010
+   Escritoras ..............       31.241       610.260
+
+ Verificacion
+politica_ok=SI
+evidencia=1  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 1 1 20 500 500 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 25.545 ms
+   CPU del proceso .............. 2.240 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      664.058     13207.479
+   Escritoras ..............       39.458       763.756
+
+ Verificacion
+politica_ok=SI
+evidencia=1  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 1 1 20 500 500 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 26.289 ms
+   CPU del proceso .............. 2.026 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      688.620     13724.626
+   Escritoras ..............       34.738       680.583
+
+ Verificacion
+politica_ok=SI
+evidencia=1  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 1 1 20 500 500 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 26.819 ms
+   CPU del proceso .............. 2.202 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      640.682     12766.776
+   Escritoras ..............       36.920       723.983
+
+ Verificacion
+politica_ok=SI
+evidencia=1  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 6 2 100 200 500 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 210.344 ms
+   CPU del proceso .............. 67.860 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1752.626    107756.907
+   Escritoras ..............      515.301     67281.382
+
+ Verificacion
+politica_ok=SI
+evidencia=118  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 6 2 100 200 500 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 204.391 ms
+   CPU del proceso .............. 64.144 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1717.140    132457.929
+   Escritoras ..............      503.116     66878.957
+
+ Verificacion
+politica_ok=SI
+evidencia=115  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 6 2 100 200 500 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 211.360 ms
+   CPU del proceso .............. 66.418 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1744.909    143181.688
+   Escritoras ..............      519.135     68357.708
+
+ Verificacion
+politica_ok=SI
+evidencia=126  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 6 2 100 200 500 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 207.880 ms
+   CPU del proceso .............. 68.188 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1721.373    164528.087
+   Escritoras ..............      498.274     65274.804
+
+ Verificacion
+politica_ok=SI
+evidencia=113  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 6 2 100 200 500 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 206.024 ms
+   CPU del proceso .............. 67.319 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1725.812    167331.053
+   Escritoras ..............      501.156     64940.581
+
+ Verificacion
+politica_ok=SI
+evidencia=118  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 2 6 100 500 200 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 297.537 ms
+   CPU del proceso .............. 48.298 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     2270.135    174424.944
+   Escritoras ..............      909.406    166302.723
+
+ Verificacion
+politica_ok=SI
+evidencia=61  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 2 6 100 500 200 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 273.502 ms
+   CPU del proceso .............. 44.845 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     2068.967    165211.523
+   Escritoras ..............      832.880    159851.773
+
+ Verificacion
+politica_ok=SI
+evidencia=33  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 2 6 100 500 200 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 321.531 ms
+   CPU del proceso .............. 48.573 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     2267.683    255142.522
+   Escritoras ..............      891.647    158878.484
+
+ Verificacion
+politica_ok=SI
+evidencia=93  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 2 6 100 500 200 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 273.336 ms
+   CPU del proceso .............. 44.391 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     2115.852    184893.561
+   Escritoras ..............      865.758    166231.714
+
+ Verificacion
+politica_ok=SI
+evidencia=30  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 2 6 100 500 200 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 282.740 ms
+   CPU del proceso .............. 45.104 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     2163.880    165644.361
+   Escritoras ..............      866.104    157388.492
+
+ Verificacion
+politica_ok=SI
+evidencia=75  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 8 8 100 0 0 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 2.320 ms
+   CPU del proceso .............. 2.970 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        1.708       570.605
+   Escritoras ..............        1.287       481.989
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 8 8 100 0 0 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 2.584 ms
+   CPU del proceso .............. 3.523 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.751       281.356
+   Escritoras ..............        0.927       183.793
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 8 8 100 0 0 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 2.269 ms
+   CPU del proceso .............. 2.678 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.221        39.764
+   Escritoras ..............        0.775       317.222
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 8 8 100 0 0 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 1.999 ms
+   CPU del proceso .............. 2.412 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.330        63.219
+   Escritoras ..............        0.440       161.522
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 8 8 100 0 0 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 34.604 ms
+   CPU del proceso .............. 59.535 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      207.248     32670.065
+   Escritoras ..............      267.368      2188.188
+
+ Verificacion
+politica_ok=SI
+evidencia=11  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 8 1 200 1000 100 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 539.323 ms
+   CPU del proceso .............. 165.680 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1413.352    123458.226
+   Escritoras ..............     1140.553      1581.303
+
+ Verificacion
+politica_ok=SI
+evidencia=243  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 8 1 200 1000 100 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 529.061 ms
+   CPU del proceso .............. 161.935 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1438.564    185405.623
+   Escritoras ..............     1154.618      1880.261
+
+ Verificacion
+politica_ok=SI
+evidencia=235  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 8 1 200 1000 100 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 516.997 ms
+   CPU del proceso .............. 160.351 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1369.107    186261.281
+   Escritoras ..............     1061.899      2134.987
+
+ Verificacion
+politica_ok=SI
+evidencia=210  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 8 1 200 1000 100 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 514.594 ms
+   CPU del proceso .............. 162.512 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1397.498    116505.845
+   Escritoras ..............     1111.698      1570.372
+
+ Verificacion
+politica_ok=SI
+evidencia=229  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond escritores 8 1 200 1000 100 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 548.209 ms
+   CPU del proceso .............. 161.777 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1487.106    209461.204
+   Escritoras ..............     1194.433      1710.005
+
+ Verificacion
+politica_ok=SI
+evidencia=228  (lectoras_pidieron_con_escritoras_pendientes)
+correcto=SI
+### cond fifo 1 1 20 500 500 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 27.576 ms
+   CPU del proceso .............. 3.245 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      667.879       796.348
+   Escritoras ..............      718.231      1248.973
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 1 1 20 500 500 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 26.691 ms
+   CPU del proceso .............. 3.029 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      659.410       838.396
+   Escritoras ..............      677.710       778.303
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 1 1 20 500 500 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 30.616 ms
+   CPU del proceso .............. 3.586 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      800.562      1047.466
+   Escritoras ..............      777.273       940.808
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 1 1 20 500 500 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 27.028 ms
+   CPU del proceso .............. 3.015 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      655.359       765.049
+   Escritoras ..............      701.284       952.700
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 1 1 20 500 500 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 28.163 ms
+   CPU del proceso .............. 3.297 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      696.040       841.272
+   Escritoras ..............      737.015       908.076
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 6 2 100 200 500 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 5
+
+ Tiempos
+   Pared ........................ 289.296 ms
+   CPU del proceso .............. 170.084 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     2519.513      3810.078
+   Escritoras ..............     2092.306      3266.192
+
+ Verificacion
+politica_ok=SI
+evidencia=400  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 6 2 100 200 500 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 4
+
+ Tiempos
+   Pared ........................ 294.563 ms
+   CPU del proceso .............. 173.546 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     2580.805      4479.539
+   Escritoras ..............     2133.767      3568.937
+
+ Verificacion
+politica_ok=SI
+evidencia=397  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 6 2 100 200 500 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 228.118 ms
+   CPU del proceso .............. 119.948 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1923.109      2749.295
+   Escritoras ..............     1553.682      2382.791
+
+ Verificacion
+politica_ok=SI
+evidencia=500  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 6 2 100 200 500 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 5
+
+ Tiempos
+   Pared ........................ 293.040 ms
+   CPU del proceso .............. 173.509 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     2548.048      4564.185
+   Escritoras ..............     2131.762      3982.831
+
+ Verificacion
+politica_ok=SI
+evidencia=400  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 6 2 100 200 500 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 283.344 ms
+   CPU del proceso .............. 166.757 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     2466.801      3350.458
+   Escritoras ..............     2037.413      2888.636
+
+ Verificacion
+politica_ok=SI
+evidencia=401  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 2 6 100 500 200 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 397.873 ms
+   CPU del proceso .............. 257.589 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     3235.203      3656.501
+   Escritoras ..............     3504.616      3810.618
+
+ Verificacion
+politica_ok=SI
+evidencia=100  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 2 6 100 500 200 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 389.823 ms
+   CPU del proceso .............. 240.336 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     3166.163      4288.201
+   Escritoras ..............     3436.750      4491.391
+
+ Verificacion
+politica_ok=SI
+evidencia=100  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 2 6 100 500 200 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 387.503 ms
+   CPU del proceso .............. 237.371 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     3151.880      4161.224
+   Escritoras ..............     3413.538      4361.507
+
+ Verificacion
+politica_ok=SI
+evidencia=99  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 2 6 100 500 200 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 463.753 ms
+   CPU del proceso .............. 264.104 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     3807.625      5017.825
+   Escritoras ..............     4180.885      5476.892
+
+ Verificacion
+politica_ok=SI
+evidencia=1  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 2 6 100 500 200 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 465.361 ms
+   CPU del proceso .............. 266.518 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     3819.951      4596.578
+   Escritoras ..............     4198.940      5027.542
+
+ Verificacion
+politica_ok=SI
+evidencia=1  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 8 8 100 0 0 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 14.529 ms
+   CPU del proceso .............. 14.830 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        1.012       127.469
+   Escritoras ..............       27.120       355.653
+
+ Verificacion
+politica_ok=SI
+evidencia=369  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 8 8 100 0 0 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 4.280 ms
+   CPU del proceso .............. 4.714 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.320        47.008
+   Escritoras ..............        4.287       232.795
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 8 8 100 0 0 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 2.073 ms
+   CPU del proceso .............. 2.067 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.266        40.045
+   Escritoras ..............        0.294       129.041
+
+ Verificacion
+politica_ok=SI
+evidencia=7  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 8 8 100 0 0 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 2.004 ms
+   CPU del proceso .............. 3.147 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        1.656       233.836
+   Escritoras ..............        0.418       133.158
+
+ Verificacion
+politica_ok=SI
+evidencia=267  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 8 8 100 0 0 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 5.081 ms
+   CPU del proceso .............. 5.212 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.801       167.063
+   Escritoras ..............        5.667       142.957
+
+ Verificacion
+politica_ok=SI
+evidencia=0  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 8 1 200 1000 100 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 407.699 ms
+   CPU del proceso .............. 249.835 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      918.401      1690.604
+   Escritoras ..............     1608.667      2315.415
+
+ Verificacion
+politica_ok=SI
+evidencia=1400  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 8 1 200 1000 100 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 424.476 ms
+   CPU del proceso .............. 267.702 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1004.832      1885.262
+   Escritoras ..............     1680.441      2519.868
+
+ Verificacion
+politica_ok=SI
+evidencia=1400  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 8 1 200 1000 100 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 427.899 ms
+   CPU del proceso .............. 272.089 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1019.883      2543.741
+   Escritoras ..............     1707.994      2963.627
+
+ Verificacion
+politica_ok=SI
+evidencia=1400  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 8 1 200 1000 100 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 420.439 ms
+   CPU del proceso .............. 268.238 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      982.646      1970.912
+   Escritoras ..............     1678.404      2586.862
+
+ Verificacion
+politica_ok=SI
+evidencia=1400  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### cond fifo 8 1 200 1000 100 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... cond
+   Politica ..................... fifo
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 440.584 ms
+   CPU del proceso .............. 289.499 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1085.042      1921.759
+   Escritoras ..............     1763.337      2477.639
+
+ Verificacion
+politica_ok=SI
+evidencia=1400  (lectoras_entraron_con_otra_lectora_activa)
+correcto=SI
+### atomic escritores 1 1 20 500 500 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 25.918 ms
+   CPU del proceso .............. 23.367 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      634.314      1978.687
+   Escritoras ..............      477.632       701.160
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 17763
+   Escritoras esperando ......... 2
+   CAS fallido .................. 0
+
+ Verificacion
+correcto=SI
+### atomic escritores 1 1 20 500 500 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 26.030 ms
+   CPU del proceso .............. 23.972 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      632.496      2504.478
+   Escritoras ..............      512.713       710.798
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 19326
+   Escritoras esperando ......... 6
+   CAS fallido .................. 0
+
+ Verificacion
+correcto=SI
+### atomic escritores 1 1 20 500 500 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 25.507 ms
+   CPU del proceso .............. 19.808 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      626.977      2465.434
+   Escritoras ..............      305.533       675.913
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 15027
+   Escritoras esperando ......... 5
+   CAS fallido .................. 0
+
+ Verificacion
+correcto=SI
+### atomic escritores 1 1 20 500 500 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 26.201 ms
+   CPU del proceso .............. 22.449 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      642.783      1485.124
+   Escritoras ..............      416.821       690.790
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 16777
+   Escritoras esperando ......... 4
+   CAS fallido .................. 0
+
+ Verificacion
+correcto=SI
+### atomic escritores 1 1 20 500 500 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 1
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 20
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 20
+   Operaciones de escritura ..... 20
+   version final ................ 20  (esperado 20)
+   doble_version final .......... 40  (esperado 40)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 26.233 ms
+   CPU del proceso .............. 19.758 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      642.861      2533.172
+   Escritoras ..............      283.460       685.962
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 14886
+   Escritoras esperando ......... 3
+   CAS fallido .................. 0
+
+ Verificacion
+correcto=SI
+### atomic escritores 6 2 100 200 500 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 160.337 ms
+   CPU del proceso .............. 911.276 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1273.353    129420.979
+   Escritoras ..............      667.129     12743.877
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 608233
+   Escritoras esperando ......... 10516
+   CAS fallido .................. 8
+
+ Verificacion
+correcto=SI
+### atomic escritores 6 2 100 200 500 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 156.845 ms
+   CPU del proceso .............. 882.279 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1252.096    112249.631
+   Escritoras ..............      585.772      9546.994
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 593960
+   Escritoras esperando ......... 11922
+   CAS fallido .................. 33
+
+ Verificacion
+correcto=SI
+### atomic escritores 6 2 100 200 500 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 152.975 ms
+   CPU del proceso .............. 860.714 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1219.110    114014.658
+   Escritoras ..............      574.932      7831.069
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 592058
+   Escritoras esperando ......... 5048
+   CAS fallido .................. 18
+
+ Verificacion
+correcto=SI
+### atomic escritores 6 2 100 200 500 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 180.311 ms
+   CPU del proceso .............. 1021.083 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1465.883    113770.912
+   Escritoras ..............      636.656     12526.671
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 667100
+   Escritoras esperando ......... 29576
+   CAS fallido .................. 62
+
+ Verificacion
+correcto=SI
+### atomic escritores 6 2 100 200 500 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 6
+   Escritoras (E) ............... 2
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 200 us
+   Duracion escritura ........... 500 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 6
+
+ Tiempos
+   Pared ........................ 155.573 ms
+   CPU del proceso .............. 874.794 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1249.023    117379.574
+   Escritoras ..............      561.485     11360.852
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 594381
+   Escritoras esperando ......... 12481
+   CAS fallido .................. 21
+
+ Verificacion
+correcto=SI
+### atomic escritores 2 6 100 500 200 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 259.813 ms
+   CPU del proceso .............. 1292.882 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1932.737    196132.180
+   Escritoras ..............     1486.243     23607.781
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 895324
+   Escritoras esperando ......... 4689
+   CAS fallido .................. 74
+
+ Verificacion
+correcto=SI
+### atomic escritores 2 6 100 500 200 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 247.244 ms
+   CPU del proceso .............. 1227.482 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1830.134    179834.804
+   Escritoras ..............     1411.482     19324.560
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 865663
+   Escritoras esperando ......... 1824
+   CAS fallido .................. 79
+
+ Verificacion
+correcto=SI
+### atomic escritores 2 6 100 500 200 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 242.650 ms
+   CPU del proceso .............. 1191.682 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1803.263    179408.850
+   Escritoras ..............     1362.038     16774.824
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 837736
+   Escritoras esperando ......... 517
+   CAS fallido .................. 78
+
+ Verificacion
+correcto=SI
+### atomic escritores 2 6 100 500 200 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 245.030 ms
+   CPU del proceso .............. 1194.440 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1807.417    180732.252
+   Escritoras ..............     1363.537     15699.518
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 825213
+   Escritoras esperando ......... 174
+   CAS fallido .................. 77
+
+ Verificacion
+correcto=SI
+### atomic escritores 2 6 100 500 200 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 2
+   Escritoras (E) ............... 6
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 500 us
+   Duracion escritura ........... 200 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 200
+   Operaciones de escritura ..... 600
+   version final ................ 600  (esperado 600)
+   doble_version final .......... 1200  (esperado 1200)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 2
+
+ Tiempos
+   Pared ........................ 268.202 ms
+   CPU del proceso .............. 1228.676 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................     1872.073    178857.511
+   Escritoras ..............     1397.506     17806.884
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 906791
+   Escritoras esperando ......... 4272
+   CAS fallido .................. 90
+
+ Verificacion
+correcto=SI
+### atomic escritores 8 8 100 0 0 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 2.162 ms
+   CPU del proceso .............. 2.261 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.064         0.280
+   Escritoras ..............        0.071         2.996
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 0
+   Escritoras esperando ......... 0
+   CAS fallido .................. 0
+
+ Verificacion
+correcto=SI
+### atomic escritores 8 8 100 0 0 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 1.980 ms
+   CPU del proceso .............. 2.291 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.047         0.561
+   Escritoras ..............        0.046         0.220
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 0
+   Escritoras esperando ......... 0
+   CAS fallido .................. 0
+
+ Verificacion
+correcto=SI
+### atomic escritores 8 8 100 0 0 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 2.159 ms
+   CPU del proceso .............. 2.372 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.047         0.300
+   Escritoras ..............        0.045         0.120
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 0
+   Escritoras esperando ......... 0
+   CAS fallido .................. 0
+
+ Verificacion
+correcto=SI
+### atomic escritores 8 8 100 0 0 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 1.762 ms
+   CPU del proceso .............. 1.911 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.049         0.481
+   Escritoras ..............        0.045         0.160
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 0
+   Escritoras esperando ......... 0
+   CAS fallido .................. 0
+
+ Verificacion
+correcto=SI
+### atomic escritores 8 8 100 0 0 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 8
+   Operaciones por hebra (K) .... 100
+   Duracion lectura ............. 0 us
+   Duracion escritura ........... 0 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 800
+   Operaciones de escritura ..... 800
+   version final ................ 800  (esperado 800)
+   doble_version final .......... 1600  (esperado 1600)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 1
+
+ Tiempos
+   Pared ........................ 1.928 ms
+   CPU del proceso .............. 2.204 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................        0.046         0.241
+   Escritoras ..............        0.045         0.141
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 0
+   Escritoras esperando ......... 0
+   CAS fallido .................. 0
+
+ Verificacion
+correcto=SI
+### atomic escritores 8 1 200 1000 100 (rep 1)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 426.588 ms
+   CPU del proceso .............. 1516.940 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      822.833     31029.165
+   Escritoras ..............      771.511      8366.693
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 349366
+   Escritoras esperando ......... 632390
+   CAS fallido .................. 496
+
+ Verificacion
+correcto=SI
+### atomic escritores 8 1 200 1000 100 (rep 2)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 404.776 ms
+   CPU del proceso .............. 1363.647 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      729.169     22117.960
+   Escritoras ..............      760.587      8233.774
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 353201
+   Escritoras esperando ......... 537464
+   CAS fallido .................. 439
+
+ Verificacion
+correcto=SI
+### atomic escritores 8 1 200 1000 100 (rep 3)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 407.229 ms
+   CPU del proceso .............. 1554.295 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      836.715     34903.914
+   Escritoras ..............      881.750      5411.563
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 394261
+   Escritoras esperando ......... 656420
+   CAS fallido .................. 194
+
+ Verificacion
+correcto=SI
+### atomic escritores 8 1 200 1000 100 (rep 4)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 404.868 ms
+   CPU del proceso .............. 1552.623 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      837.830     27021.611
+   Escritoras ..............      865.078      9289.113
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 447542
+   Escritoras esperando ......... 576800
+   CAS fallido .................. 223
+
+ Verificacion
+correcto=SI
+### atomic escritores 8 1 200 1000 100 (rep 5)
+============================================================
+ RESUMEN DE EJECUCION
+============================================================
+
+ Configuracion
+   Modo ......................... atomic
+   Politica ..................... escritores
+   Lectoras (L) ................. 8
+   Escritoras (E) ............... 1
+   Operaciones por hebra (K) .... 200
+   Duracion lectura ............. 1000 us
+   Duracion escritura ........... 100 us
+   Traza ........................ SI
+
+ Operaciones y registro compartido
+   Operaciones de lectura ....... 1600
+   Operaciones de escritura ..... 200
+   version final ................ 200  (esperado 200)
+   doble_version final .......... 400  (esperado 400)
+   Inconsistencias .............. 0
+   Violaciones de exclusion ..... 0
+   Max. lectoras simultaneas .... 8
+
+ Tiempos
+   Pared ........................ 410.948 ms
+   CPU del proceso .............. 1543.868 ms
+
+ Espera por solicitud (us)      promedio        maximo
+   Lectoras ................      839.538     45172.931
+   Escritoras ..............      809.247     19486.065
+
+ Intentos de admision fallidos
+   Recurso ocupado .............. 342878
+   Escritoras esperando ......... 641723
+   CAS fallido .................. 154
+
+ Verificacion
+correcto=SI
