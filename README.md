@@ -1,30 +1,66 @@
 # Tarea 2: Lectores y escritores
 
 **Políticas de prioridad: monitores y operaciones atómicas**  
-*Sistemas Operativos, 2026*
+*Sistemas Operativos, 2026 — Universidad de Concepción*  
+*Profesora: Cecilia Paola Hernández Rivas*
 
-## Estructura modular del proyecto
+## Integrantes
 
-El proyecto está dividido en módulos independientes siguiendo las especificaciones del enunciado para facilitar el trabajo colaborativo del equipo:
+- Pablo Bascuñán Espina
+- Martin Bastias Neira
+- Javiera Díaz Grandón
+- Cristobal Valenzuela Escobar
 
-| Archivo | Descripción y Responsabilidad | Requisitos |
-| :--- | :--- | :--- |
-| `control_rw.hpp` | Interfaz base abstracta `ControlRW`, `enum class Politica`, estructura compartida `Registro` y declaración de `thread_local int id_hebra`. | Base común, R2, R6 |
-| `monitor_rw.hpp` / `monitor_rw.cpp` | Clase `MonitorRW` (Parte I) que utiliza `std::mutex` y `std::condition_variable` para implementar las 3 políticas (`Lectores`, `Escritores`, `Fifo`) y registrar la traza de admisión. | Parte I: R3, R4, R5, R6, R7 |
-| `control_atomico_rw.hpp` / `control_atomico_rw.cpp` | Clase `ControlAtomicoRW` (Parte II) que implementa la política de prioridad de escritores empaquetando el estado en un `std::atomic<std::uint64_t>` con CAS y contabilizando intentos fallidos por causa. | Parte II: R8, R9, R10 |
-| `verificador.hpp` / `verificador.cpp` | Estructuras `AnotacionTraza`, `ResultadoVerificacion` y función `verificar_traza()` para comprobar invariantes de admisión, prioridad de cada política e indicador de evidencia. | R6 |
-| `rw.cpp` | Programa principal: validación de argumentos de línea de comandos, creación y `join()` de hebras lectoras/escritoras, verificación de invariantes sobre `Registro` y medición de tiempos de pared/CPU/espera. | R1, R2, E1, E2 |
-| `Makefile` | Reglas de compilación estándar (`make`), con ThreadSanitizer (`make tsan`) y limpieza (`make clean`). | Sección 5 |
-| `readme.txt` | Instrucciones de compilación y ejecución requeridas para la entrega. | Sección 5 |
+## Estructura del proyecto
 
-## Compilación rápida
+| Archivo / Carpeta | Descripción |
+| :--- | :--- |
+| `control_rw.hpp` | Interfaz base abstracta `ControlRW`, enumeración `Politica`, estructura compartida `Registro` y declaración de `thread_local int id_hebra`. |
+| `monitor_rw.hpp` / `monitor_rw.cpp` | Implementación de `MonitorRW` con `std::mutex` y `std::condition_variable` para las políticas `Lectores`, `Escritores` y `Fifo`, junto con el registro de la traza de admisión. |
+| `verificador.hpp` / `verificador.cpp` | Estructuras de traza (`AnotacionTraza`, `ResultadoVerificacion`) y función `verificar_traza()` para comprobar exclusión mutua, reglas de prioridad e indicador de evidencia. |
+| `control_atomico_rw.hpp` / `control_atomico_rw.cpp` | Implementación de `ControlAtomicoRW` con prioridad de escritores en una única palabra `std::atomic<std::uint64_t>` mediante CAS y contadores `thread_local` por causa de fallo. |
+| `rw.cpp` | Programa principal: validación de argumentos, creación y `join()` de hebras, verificación de invariantes, medición de tiempos de pared/CPU/espera y resumen de salida. |
+| `Makefile` | Reglas de compilación estándar (`make`), con ThreadSanitizer (`make tsan`) y limpieza (`make clean`). |
+| `run_e1.sh` | Script para ejecutar las 100 corridas del experimento E1 (4 casos × 5 configuraciones × 5 repeticiones) y generar tablas resumen. |
+| `resultados/` | Salidas completas (`e1_resultados.txt`), CSV (`e1_resumen.csv`) y tablas (`e1_tablas.md`) de E1. |
+| `readme.txt` | Instrucciones de compilación, ejecución y reproducción de resultados. |
+
+## Compilación
+
+En Linux o WSL con `g++` (C++17) y `pthreads`:
 
 ```bash
-make
+make        # Genera el ejecutable principal ./rw
+make tsan   # Genera ./rw_tsan instrumentado con ThreadSanitizer
+make clean  # Elimina binarios generados
 ```
 
-O manualmente con `g++`:
+Compilación manual equivalente:
 
 ```bash
 g++ -std=c++17 -O2 -Wall -Wextra -pthread rw.cpp monitor_rw.cpp control_atomico_rw.cpp verificador.cpp -o rw
 ```
+
+## Ejecución y reproducción de resultados
+
+Formato general:
+
+```bash
+./rw <modo> <politica> <L> <E> <K> <dur_lec_us> <dur_esc_us> [notraza]
+```
+
+- **Ejemplos básicos:**
+  ```bash
+  ./rw cond lectores 6 2 100 200 500
+  ./rw cond escritores 6 2 100 200 500
+  ./rw cond fifo 6 2 100 200 500
+  ./rw atomic escritores 6 2 100 200 500
+  ./rw cond escritores 6 2 100 200 500 notraza
+  ```
+- **Reproducir E1:**
+  ```bash
+  chmod +x run_e1.sh
+  ./run_e1.sh
+  ```
+- **Reproducir E2 (política `escritores`, 5 repeticiones por caso):** ejecutar `cond escritores ... notraza` y `atomic escritores ...` en las configuraciones `1 1 20 500 500`, `6 2 100 200 500`, `2 6 100 500 200`, `8 8 10000 0 0` y `8 1 200 1000 100` (detalle completo en `readme.txt`).
+- **Verificar con ThreadSanitizer:** ejecutar `./rw_tsan` tras `make tsan` sobre las cuatro variantes (`cond lectores`, `cond escritores`, `cond fifo` y `atomic escritores`).
